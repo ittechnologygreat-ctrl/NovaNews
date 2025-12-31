@@ -1,0 +1,7 @@
+{
+  "name": "NovaNews",
+  "description": "Professional real-time news aggregator with localized updates, global tracking, and personalized bookmarks.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
